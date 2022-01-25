@@ -1,4 +1,4 @@
-## Guidelines
+## Notice
 
 [Platform Project](http://platform.entilda.com) is simple and easy to use!
 
